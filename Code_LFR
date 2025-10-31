@@ -1,6 +1,6 @@
 //Line Follower Robot
- //first , you need to insstall the motor driver for L293D motor driver
-// Go to Sketch-> Include Librabry-> Manage Library-> Search for Adafruit Motor Shield V1
+ //first , you need to install the motor driver for L293D motor driver
+// Go to Sketch-> Include Library-> Manage Library-> Search for Adafruit Motor Shield V1
 #include <AFMotor.h>
 
 #define left A0
